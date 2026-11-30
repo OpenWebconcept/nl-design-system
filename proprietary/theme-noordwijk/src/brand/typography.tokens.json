@@ -8,12 +8,12 @@
       },
       "font-size": {
         "base": {
-          "$value": "{utrecht.paragraph.font-size}"
+          "$value": "{noordwijk.font-size.md}"
         }
       },
       "font-weight": {
         "base": {
-          "$value": "{utrecht.paragraph.font-weight}"
+          "$value": "{noordwijk.typography.font-weight.normal}"
         }
       },
       "line-height": {

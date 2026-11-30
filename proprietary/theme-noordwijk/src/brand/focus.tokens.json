@@ -2,14 +2,14 @@
   "basis": {
     "focus": {
       "outline-color": {
-        "$value": "{utrecht.focus.outline-color}"
+        "$value": "{noordwijk.color.black.0}"
       }
     }
   },
   "owc": {
     "focus": {
       "outline-offset": {
-        "$value": "{utrecht.focus.outline-offset}"
+        "$value": "{noordwijk.size.2xs}"
       }
     }
   }

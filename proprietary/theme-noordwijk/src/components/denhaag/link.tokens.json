@@ -2,7 +2,7 @@
   "denhaag": {
     "link": {
       "hover-color": {
-        "$value": "{utrecht.link.hover.color}"
+        "$value": "#16113b"
       }
     }
   }

@@ -8,16 +8,26 @@ This theme contains the complete [Noordwijk set from the Conduction theme reposi
 
 The Conduction tokens are in folders per vendor, as in the Conduction repository:
 
-| Folder                          | Contents                                                                          |
-| ------------------------------- | --------------------------------------------------------------------------------- |
-| `src/brand/conduction/`         | the Conduction brand tokens (`noordwijk.*`): colours, font sizes, sizes and fonts |
-| `src/common/utrecht/`           | shared Utrecht tokens: action and space                                           |
-| `src/components/utrecht/`       | Utrecht components                                                                |
-| `src/components/conduction/`    | Conduction components                                                             |
-| `src/components/denhaag/`       | Den Haag components (process steps from Conduction, plus ours)                    |
-| `src/components/open-catalogi/` | Open Catalogi components                                                          |
+| Folder                          | Contents                                                                                         |
+| ------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `src/brand/conduction/`         | the Conduction brand tokens (`noordwijk.*`): colours, font sizes, sizes and fonts                |
+| `src/common/utrecht/`           | shared Utrecht tokens: action and space                                                          |
+| `src/components/utrecht/`       | Utrecht components                                                                               |
+| `src/components/conduction/`    | Conduction components                                                                            |
+| `src/components/denhaag/`       | the Den Haag components of this design system, including the process steps of the Conduction set |
+| `src/components/open-catalogi/` | Open Catalogi components                                                                         |
 
-The tokens of this design system (`owc.*`, `basis.*`, `nl.*` and the Den Haag components we deliver) refer to the Conduction tokens wherever they match, so the Conduction set is the single source. They are in `src/brand/` (`owc.*`), `src/components/nl/` and `src/components/denhaag/`.
+The tokens of this design system are layered on top of it. Only the brand layer refers to the Conduction set:
+
+```text
+noordwijk.*        Conduction brand tokens (src/brand/conduction/)
+  ↓
+owc.*, basis.*     brand and basis layer (src/brand/, src/basis/)
+  ↓
+nl.*, denhaag.*    the components of this design system (src/components/nl/, src/components/denhaag/)
+```
+
+The components refer to `owc.*` and `basis.*`, never to the Conduction component tokens (`utrecht.*`, `conduction.*`). Where no brand or basis token exists, such as the padding of a card, they have their own value, equal to the Conduction value. The alert colours come from `basis.color.info`, `negative`, `positive` and `warning`, which refer to the alert colours of the Conduction brand tokens.
 
 ### From the website
 
@@ -32,7 +42,7 @@ The website [noordwijk.nl](https://www.noordwijk.nl/) (theme stylesheet `sage/pu
 
 ### Contrast corrections
 
-These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does; the token's description names the Conduction value.
+These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value; the step marker colours are in the process steps of this design system, which use the alert colours of `basis.color.positive` and `basis.color.warning`.
 
 | Token                                                                                      | Conduction | Theme     | Reason                          |
 | ------------------------------------------------------------------------------------------ | ---------- | --------- | ------------------------------- |

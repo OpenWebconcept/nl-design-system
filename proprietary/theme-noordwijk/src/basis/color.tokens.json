@@ -1,0 +1,50 @@
+{
+  "basis": {
+    "color": {
+      "info": {
+        "bg-default": {
+          "$value": "{noordwijk.color.alert-info-background}"
+        },
+        "color-default": {
+          "$value": "{noordwijk.color.alert-info}"
+        },
+        "color-document": {
+          "$value": "{noordwijk.color.alert-info}"
+        }
+      },
+      "negative": {
+        "bg-default": {
+          "$value": "{noordwijk.color.alert-error-background}"
+        },
+        "color-default": {
+          "$value": "{noordwijk.color.alert-error}"
+        },
+        "color-document": {
+          "$value": "{noordwijk.color.alert-error}"
+        }
+      },
+      "positive": {
+        "bg-default": {
+          "$value": "{noordwijk.color.alert-succes-background}"
+        },
+        "color-default": {
+          "$value": "{noordwijk.color.alert-succes}"
+        },
+        "color-document": {
+          "$value": "{noordwijk.color.alert-succes}"
+        }
+      },
+      "warning": {
+        "bg-default": {
+          "$value": "{noordwijk.color.alert-warning-background}"
+        },
+        "color-default": {
+          "$value": "{noordwijk.color.alert-warning}"
+        },
+        "color-document": {
+          "$value": "{noordwijk.color.alert-warning}"
+        }
+      }
+    }
+  }
+}
