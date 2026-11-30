@@ -75,6 +75,7 @@ Voeg alleen de bestanden toe die je nodig hebt: een theme zonder eigen focus-out
 | `owc.typography.font-size.base`                              | bodytekst                                                                 |
 | `owc.typography.font-size.lg`                                | introtekst en heading 5                                                   |
 | `owc.typography.font-size.xl` t/m `4xl`                      | heading 4 t/m heading 1, en de koppen van process steps                   |
+| `owc.typography.font-weight.base`                            | het gewicht van bodytekst                                                 |
 | `owc.typography.line-height.base`                            | bodytekst                                                                 |
 | `owc.focus.outline-width`, `outline-style`, `outline-offset` | de focus-outline                                                          |
 | `owc.button.*`                                               | de vorm en typografie van alle buttons (Den Haag en NL Design System)     |

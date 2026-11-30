@@ -29,6 +29,11 @@
           "$value": "{owc.typography.font-size.4xl}"
         }
       },
+      "font-weight": {
+        "default": {
+          "$value": "{owc.typography.font-weight.base}"
+        }
+      },
       "line-height": {
         "md": {
           "$value": "{owc.typography.line-height.base}"
