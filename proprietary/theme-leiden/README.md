@@ -4,7 +4,7 @@ Design tokens for the Leiden municipality theme.
 
 ## Sources
 
-This theme contains the complete [Leiden set from the Conduction theme repository](https://github.com/ConductionNL/conduction-theme/tree/d1107833d3e97a03f5ccf62a5fd7d31cb945d0af/municipalities/leiden-design-tokens) (`main`, commit `d110783`), so it can replace `@nl-design-system-unstable/leiden-design-tokens`. It outputs the same CSS variables with the same values (`--leiden-*`, `--utrecht-*`, `--conduction-*`, `--denhaag-*` and `--open-catalogi-*`), apart from the contrast corrections listed below. The selector is `.theme-leiden`, not `.leiden-theme`.
+This theme contains the complete [Leiden set from the Conduction theme repository](https://github.com/ConductionNL/conduction-theme/tree/d1107833d3e97a03f5ccf62a5fd7d31cb945d0af/municipalities/leiden-design-tokens) (`ConductionNL/conduction-theme`, `main`, commit `d110783`). It outputs the same CSS variables with the same values (`--leiden-*`, `--utrecht-*`, `--conduction-*`, `--denhaag-*` and `--open-catalogi-*`), apart from the contrast corrections listed below. The selector is `.theme-leiden`, not `.leiden-theme`.
 
 The Conduction tokens are in folders per vendor, as in the Conduction repository:
 
