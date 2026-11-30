@@ -2,7 +2,7 @@
   "nl": {
     "paragraph": {
       "color": {
-        "$value": "#000000"
+        "$value": "{utrecht.paragraph.color}"
       },
       "font-family": {
         "$value": "{basis.text.font-family.default}"
@@ -17,10 +17,10 @@
         "$value": "{basis.text.line-height.md}"
       },
       "margin-block-end": {
-        "$value": "0"
+        "$value": "{utrecht.paragraph.margin-block-end}"
       },
       "margin-block-start": {
-        "$value": "0"
+        "$value": "{utrecht.paragraph.margin-block-start}"
       }
     }
   }

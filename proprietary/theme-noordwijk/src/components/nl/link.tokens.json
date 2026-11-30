@@ -1,0 +1,12 @@
+{
+  "nl": {
+    "link": {
+      "hover-color": {
+        "$value": "{utrecht.link.hover.color}"
+      },
+      "text-underline-offset": {
+        "$value": "{utrecht.link.text-underline-offset}"
+      }
+    }
+  }
+}

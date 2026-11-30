@@ -1,0 +1,27 @@
+{
+  "nl": {
+    "number-badge": {
+      "background-color": {
+        "$value": "{utrecht.badge-counter.background-color}"
+      },
+      "border-radius": {
+        "$value": "{utrecht.badge-counter.border-radius}"
+      },
+      "color": {
+        "$value": "{utrecht.badge-counter.color}"
+      },
+      "font-size": {
+        "$value": "{utrecht.badge-counter.font-size}"
+      },
+      "font-weight": {
+        "$value": "{utrecht.badge-counter.font-weight}"
+      },
+      "padding-block": {
+        "$value": "{utrecht.badge-counter.padding-block}"
+      },
+      "padding-inline": {
+        "$value": "{utrecht.badge-counter.padding-inline}"
+      }
+    }
+  }
+}

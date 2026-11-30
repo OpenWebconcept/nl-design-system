@@ -1,0 +1,33 @@
+{
+  "denhaag": {
+    "file": {
+      "border-color": {
+        "$value": "{conduction.download-card.border-color}"
+      },
+      "border-radius": {
+        "$value": "{conduction.download-card.border-radius}"
+      },
+      "left-padding-inline-end": {
+        "$value": "{conduction.download-card.padding-inline-end}"
+      },
+      "left-padding-inline-start": {
+        "$value": "{conduction.download-card.padding-inline-start}"
+      },
+      "link-gap": {
+        "$value": "{conduction.download-card.icon.gap}"
+      },
+      "right-padding-block-end": {
+        "$value": "{conduction.download-card.padding-block-end}"
+      },
+      "right-padding-block-start": {
+        "$value": "{conduction.download-card.padding-block-start}"
+      },
+      "right-padding-inline-end": {
+        "$value": "{conduction.download-card.padding-inline-end}"
+      },
+      "right-padding-inline-start": {
+        "$value": "{conduction.download-card.padding-inline-start}"
+      }
+    }
+  }
+}

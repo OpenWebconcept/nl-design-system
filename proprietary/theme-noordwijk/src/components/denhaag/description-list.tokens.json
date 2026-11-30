@@ -2,10 +2,10 @@
   "denhaag": {
     "description-list": {
       "margin-block-end": {
-        "$value": "16px"
+        "$value": "{utrecht.data-list.margin-block-end}"
       },
       "margin-block-start": {
-        "$value": "16px"
+        "$value": "{utrecht.data-list.margin-block-start}"
       }
     }
   }

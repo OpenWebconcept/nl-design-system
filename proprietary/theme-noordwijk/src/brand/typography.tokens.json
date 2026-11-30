@@ -8,12 +8,12 @@
       },
       "font-size": {
         "base": {
-          "$value": "1rem"
+          "$value": "{utrecht.paragraph.font-size}"
         }
       },
       "font-weight": {
         "base": {
-          "$value": "300"
+          "$value": "{utrecht.paragraph.font-weight}"
         }
       },
       "line-height": {

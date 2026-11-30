@@ -1,0 +1,49 @@
+{
+  "denhaag": {
+    "case-card": {
+      "border-radius": {
+        "$value": "{conduction.card-wrapper.border-radius}"
+      },
+      "context-color": {
+        "$value": "#00784a"
+      },
+      "title-color": {
+        "$value": "{conduction.card-header.title.color}"
+      },
+      "list": {
+        "context-color": {
+          "$value": "#00784a"
+        },
+        "title-color": {
+          "$value": "{conduction.card-header.title.color}"
+        },
+        "wrapper": {
+          "padding-block-end": {
+            "$value": "{conduction.card-wrapper.padding-block-end}"
+          },
+          "padding-block-start": {
+            "$value": "{conduction.card-wrapper.padding-block-start}"
+          },
+          "padding-inline-end": {
+            "$value": "{conduction.card-wrapper.padding-inline-end}"
+          },
+          "padding-inline-start": {
+            "$value": "{conduction.card-wrapper.padding-inline-start}"
+          }
+        }
+      },
+      "wrapper-padding-block-end": {
+        "$value": "{conduction.card-wrapper.padding-block-end}"
+      },
+      "wrapper-padding-block-start": {
+        "$value": "{conduction.card-wrapper.padding-block-start}"
+      },
+      "wrapper-padding-inline-end": {
+        "$value": "{conduction.card-wrapper.padding-inline-end}"
+      },
+      "wrapper-padding-inline-start": {
+        "$value": "{conduction.card-wrapper.padding-inline-start}"
+      }
+    }
+  }
+}

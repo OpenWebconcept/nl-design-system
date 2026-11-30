@@ -2,14 +2,14 @@
   "basis": {
     "focus": {
       "outline-color": {
-        "$value": "#000000"
+        "$value": "{utrecht.focus.outline-color}"
       }
     }
   },
   "owc": {
     "focus": {
       "outline-offset": {
-        "$value": "4px"
+        "$value": "{utrecht.focus.outline-offset}"
       }
     }
   }

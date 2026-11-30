@@ -1,0 +1,52 @@
+{
+  "denhaag": {
+    "tabs": {
+      "border-color": {
+        "$value": "{conduction.tabs.tab.list.border-bottom-color}"
+      },
+      "tab": {
+        "color": {
+          "$value": "{conduction.tabs.tab.color}"
+        },
+        "font-size": {
+          "$value": "{conduction.tabs.tab.font-size}"
+        },
+        "font-weight": {
+          "$value": "{conduction.tabs.tab.font-weight}"
+        },
+        "padding-block-end": {
+          "$value": "{conduction.tabs.tab.padding-block-end}"
+        },
+        "padding-block-start": {
+          "$value": "{conduction.tabs.tab.padding-block-start}"
+        },
+        "padding-inline-end": {
+          "$value": "{conduction.tabs.tab.padding-inline-end}"
+        },
+        "padding-inline-start": {
+          "$value": "{conduction.tabs.tab.padding-inline-start}"
+        },
+        "selected-color": {
+          "$value": "{conduction.tabs.tab.selected.color}"
+        },
+        "selected-font-weight": {
+          "$value": "{conduction.tabs.tab.selected.font-weight}"
+        },
+        "panel": {
+          "padding-block-end": {
+            "$value": "{conduction.tabs.tab.panel.padding-block-end}"
+          },
+          "padding-block-start": {
+            "$value": "{conduction.tabs.tab.panel.padding-block-start}"
+          },
+          "padding-inline-end": {
+            "$value": "{conduction.tabs.tab.panel.padding-inline-end}"
+          },
+          "padding-inline-start": {
+            "$value": "{conduction.tabs.tab.panel.padding-inline-start}"
+          }
+        }
+      }
+    }
+  }
+}

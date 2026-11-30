@@ -319,8 +319,10 @@
       "padding-inline-end": {
         "$value": "0"
       },
-      "icon-gap": {
-        "$value": "4px"
+      "icon": {
+        "gap": {
+          "$value": "4px"
+        }
       }
     }
   }

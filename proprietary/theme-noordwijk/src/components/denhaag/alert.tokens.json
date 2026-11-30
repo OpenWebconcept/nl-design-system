@@ -1,0 +1,77 @@
+{
+  "denhaag": {
+    "alert": {
+      "gap": {
+        "$value": "{utrecht.alert.icon.gap}"
+      },
+      "info": {
+        "background-color": {
+          "$value": "{utrecht.alert.background-color}"
+        },
+        "close-icon-color": {
+          "$value": "{utrecht.alert.color}"
+        },
+        "icon-color": {
+          "$value": "{utrecht.alert.icon.color}"
+        },
+        "paragraph-color": {
+          "$value": "{utrecht.alert.color}"
+        },
+        "title-color": {
+          "$value": "{utrecht.alert.color}"
+        }
+      },
+      "error": {
+        "background-color": {
+          "$value": "{utrecht.alert.error.background-color}"
+        },
+        "close-icon-color": {
+          "$value": "{utrecht.alert.error.color}"
+        },
+        "icon-color": {
+          "$value": "{utrecht.alert.icon.error.color}"
+        },
+        "paragraph-color": {
+          "$value": "{utrecht.alert.error.color}"
+        },
+        "title-color": {
+          "$value": "{utrecht.alert.error.color}"
+        }
+      },
+      "success": {
+        "background-color": {
+          "$value": "{utrecht.alert.ok.background-color}"
+        },
+        "close-icon-color": {
+          "$value": "{utrecht.alert.ok.color}"
+        },
+        "icon-color": {
+          "$value": "{utrecht.alert.icon.ok.color}"
+        },
+        "paragraph-color": {
+          "$value": "{utrecht.alert.ok.color}"
+        },
+        "title-color": {
+          "$value": "{utrecht.alert.ok.color}"
+        }
+      },
+      "warning": {
+        "background-color": {
+          "$value": "{utrecht.alert.warning.background-color}"
+        },
+        "close-icon-color": {
+          "$value": "{utrecht.alert.warning.color}"
+        },
+        "icon-color": {
+          "$value": "{utrecht.alert.icon.warning.color}"
+        },
+        "paragraph-color": {
+          "$value": "{utrecht.alert.warning.color}"
+        },
+        "title-color": {
+          "$value": "{utrecht.alert.warning.color}"
+        }
+      }
+    }
+  }
+}
