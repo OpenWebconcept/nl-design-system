@@ -4,12 +4,18 @@ Design tokens for the Noordwijk municipality theme.
 
 ## Sources
 
-The values were measured on [noordwijk.nl](https://www.noordwijk.nl/) (theme stylesheet `sage/public/build/assets/frontend-*.css`) on 26 November 2026.
+The theme combines two sources:
+
+1. The website [noordwijk.nl](https://www.noordwijk.nl/) (theme stylesheet `sage/public/build/assets/frontend-*.css`), measured on 26 November 2026, for the primary colour, the font, the body text (size, weight 300 and line height) and the buttons.
+2. The [Noordwijk set in the Conduction theme repository](https://github.com/ConductionNL/conduction-theme/tree/d1107833d3e97a03f5ccf62a5fd7d31cb945d0af/municipalities/noordwijk-design-tokens) (`main`, commit `d110783`) for the other components: headings, links, the focus outline, alerts, tabs, process steps, the number badge and the description list.
+
+### From the website
 
 | Token                             | Value                                                                                 | Used on noordwijk.nl for                                   |
 | --------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | `owc.color.primary`               | `#2c2276`                                                                             | links, headings and the primary button                     |
 | `owc.typography.font-family.sans` | Roboto                                                                                | all text, including headings                               |
+| `owc.typography.font-weight.base` | 300                                                                                   | body text                                                  |
 | `owc.button.*`                    | radius 5px, padding 1.4em 1.8em, `clamp(0.8255rem, …, 0.9091rem)`, weight 500         | buttons                                                    |
 | `owc.focus.outline-offset`        | 4px                                                                                   | the focus outline                                          |
 | `denhaag.button.font-family`      | Roboto Slab                                                                           | buttons                                                    |
@@ -17,12 +23,26 @@ The values were measured on [noordwijk.nl](https://www.noordwijk.nl/) (theme sty
 
 The body text size (`clamp(0.875rem, …, 1rem)`) and line height (1.75) of the website are the same as the defaults in `@openwebconcept/design-tokens`, so the theme does not set them.
 
-The [Noordwijk tokens in the NL Design System themes repository](https://github.com/nl-design-system/themes/tree/main/proprietary/noordwijk-design-tokens) and the [Conduction set](https://github.com/ConductionNL/conduction-theme/tree/main/municipalities/noordwijk-design-tokens) agree with each other and with the website: primary colour `#2c2276`, Roboto for text and Roboto Slab for buttons. Earlier versions of this theme used `#417aa9` as the primary colour; on the website that is the secondary colour (the light blue button), so the primary colour is now `#2c2276`.
+### From the Conduction set
 
-Deliberate differences from the website:
+| Token                        | Value                                                                                                                                                |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `nl.heading.level-1` to `5`  | colour `#2c2276`; sizes 36, 26, 21, 16 and 14px; weights 700, 700, 300, 300 and 300; margins 18px above and 48, 48, 32, 24 and 24px below            |
+| `nl.link`, `denhaag.link`    | hover `#16113b`, underline offset 0.25em                                                                                                             |
+| `basis.focus.outline-color`  | `#000000`                                                                                                                                            |
+| `denhaag.alert.*`            | info `#004085` on `#cce5ff`, error `#721c24` on `#f8d7da`, success `#155724` on `#d4edda`, warning `#856404` on `#fff3cd`; 8px between icon and text |
+| `denhaag.tabs.*`             | text `#4a4a4a`, weight 300 (selected 700), 1rem, padding 8px 14px, panel padding 24px, border `#d1d1d1`                                              |
+| `denhaag.process-steps.*`    | heading 1.125rem bold in `#000000`, step distance 10px, markers of 30px in the colours of the alerts                                                 |
+| `nl.number-badge.*`          | white on `#2c2276`, round, 1rem, weight 300, padding 4px                                                                                             |
+| `denhaag.description-list.*` | margins 16px                                                                                                                                         |
 
-- The theme does not take over the light weight (300) of body text on the website, for readability.
-- The website shows the focus outline in the browser's own style (`outline-style: auto`). The theme keeps the solid outline in the primary colour from `@openwebconcept/design-tokens` and only takes over the offset.
+The Conduction set and the [Noordwijk tokens in the NL Design System themes repository](https://github.com/nl-design-system/themes/tree/main/proprietary/noordwijk-design-tokens) agree with the website on the primary colour `#2c2276`, Roboto for text and Roboto Slab for buttons. Earlier versions of this theme used `#417aa9` as the primary colour; on the website that is the secondary colour (the light blue button), so the primary colour is now `#2c2276`.
+
+Deliberate differences from the sources:
+
+- The buttons follow the website. The Conduction set has a light blue default button (`#6096c7`, hover `#4685be`) with white text, which does not meet the WCAG contrast of 4.5:1 (3.1:1 and 3.9:1).
+- The Conduction headings have a fixed size. The theme uses these sizes from a viewport of 1440px and scales headings 1 to 3 down to the sizes of `@openwebconcept/design-tokens` on small screens, so long words fit on a phone. Heading 5 uses weight 300: the Conduction token asks for 100, but the set does not load Roboto in weight 100, so it shows as 300. The Conduction set has no heading 6, so it keeps the defaults.
+- The process step markers use `#155724` instead of `#28a745` for a completed step and `#856404` instead of `#ffc107` for a warning, because the Conduction colours do not meet the WCAG contrast of 3:1 on their background (2.5:1 and 1.5:1). The Conduction set gives each marker state its own border width; the Den Haag step marker has a single border width, so the theme keeps the default.
 
 ## Installation
 

@@ -1,4 +1,11 @@
 {
+  "basis": {
+    "focus": {
+      "outline-color": {
+        "$value": "#000000"
+      }
+    }
+  },
   "owc": {
     "focus": {
       "outline-offset": {

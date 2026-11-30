@@ -1,0 +1,19 @@
+{
+  "denhaag": {
+    "link": {
+      "hover-color": {
+        "$value": "#16113b"
+      }
+    }
+  },
+  "nl": {
+    "link": {
+      "hover-color": {
+        "$value": "#16113b"
+      },
+      "text-underline-offset": {
+        "$value": "0.25em"
+      }
+    }
+  }
+}

@@ -5,6 +5,11 @@
         "sans": {
           "$value": "Roboto, sans-serif"
         }
+      },
+      "font-weight": {
+        "base": {
+          "$value": "300"
+        }
       }
     }
   }
