@@ -1,0 +1,33 @@
+{
+  "denhaag": {
+    "file": {
+      "border-color": {
+        "$value": "#d1d1d1"
+      },
+      "border-radius": {
+        "$value": "5px"
+      },
+      "left-padding-inline-end": {
+        "$value": "18px"
+      },
+      "left-padding-inline-start": {
+        "$value": "18px"
+      },
+      "link-gap": {
+        "$value": "8px"
+      },
+      "right-padding-block-end": {
+        "$value": "18px"
+      },
+      "right-padding-block-start": {
+        "$value": "18px"
+      },
+      "right-padding-inline-end": {
+        "$value": "18px"
+      },
+      "right-padding-inline-start": {
+        "$value": "18px"
+      }
+    }
+  }
+}

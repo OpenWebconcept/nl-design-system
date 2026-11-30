@@ -6,9 +6,19 @@
           "$value": "Roboto, sans-serif"
         }
       },
+      "font-size": {
+        "base": {
+          "$value": "1rem"
+        }
+      },
       "font-weight": {
         "base": {
           "$value": "300"
+        }
+      },
+      "line-height": {
+        "base": {
+          "$value": "1.5"
         }
       }
     }
