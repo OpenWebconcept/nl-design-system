@@ -38,7 +38,7 @@
         "$value": "{basis.text.font-size.md}"
       },
       "font-weight": {
-        "$value": "400"
+        "$value": "{basis.text.font-weight.default}"
       },
       "item-first-column-width": {
         "$value": "240px"
