@@ -1,0 +1,55 @@
+{
+  "basis": {
+    "color": {
+      "default": {
+        "color-document": {
+          "$value": "{roosendaal.color.black.3}"
+        }
+      },
+      "info": {
+        "bg-default": {
+          "$value": "{roosendaal.color.alert-info-background}"
+        },
+        "color-default": {
+          "$value": "{roosendaal.color.alert-info}"
+        },
+        "color-document": {
+          "$value": "{roosendaal.color.alert-info}"
+        }
+      },
+      "negative": {
+        "bg-default": {
+          "$value": "{roosendaal.color.alert-error-background}"
+        },
+        "color-default": {
+          "$value": "{roosendaal.color.alert-error}"
+        },
+        "color-document": {
+          "$value": "{roosendaal.color.alert-error}"
+        }
+      },
+      "positive": {
+        "bg-default": {
+          "$value": "{roosendaal.color.alert-succes-background}"
+        },
+        "color-default": {
+          "$value": "{roosendaal.color.alert-succes}"
+        },
+        "color-document": {
+          "$value": "{roosendaal.color.alert-succes}"
+        }
+      },
+      "warning": {
+        "bg-default": {
+          "$value": "{roosendaal.color.alert-warning-background}"
+        },
+        "color-default": {
+          "$value": "{roosendaal.color.alert-warning}"
+        },
+        "color-document": {
+          "$value": "{roosendaal.color.alert-warning}"
+        }
+      }
+    }
+  }
+}
