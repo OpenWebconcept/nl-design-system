@@ -1,0 +1,16 @@
+{
+  "basis": {
+    "focus": {
+      "outline-color": {
+        "$value": "{gouda.color.blue.50}"
+      }
+    }
+  },
+  "owc": {
+    "focus": {
+      "outline-offset": {
+        "$value": "{gouda.size.xs}"
+      }
+    }
+  }
+}

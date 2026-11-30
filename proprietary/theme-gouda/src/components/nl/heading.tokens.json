@@ -1,0 +1,111 @@
+{
+  "nl": {
+    "heading": {
+      "level-1": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "clamp(1.567rem, 1.3896rem + 0.8871vw, 2.188rem)"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "margin-block-end": {
+          "$value": "48px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-2": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "clamp(1.2403rem, 1.0947rem + 0.7281vw, 1.75rem)"
+        },
+        "font-weight": {
+          "$value": "400"
+        },
+        "margin-block-end": {
+          "$value": "48px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-3": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "clamp(1.1813rem, 1.126rem + 0.2767vw, 1.375rem)"
+        },
+        "font-weight": {
+          "$value": "400"
+        },
+        "margin-block-end": {
+          "$value": "32px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-4": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "1.125rem"
+        },
+        "font-weight": {
+          "$value": "400"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-5": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "1rem"
+        },
+        "font-weight": {
+          "$value": "500"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-6": {
+        "color": {
+          "$value": "#333333"
+        },
+        "font-size": {
+          "$value": "1rem"
+        },
+        "font-weight": {
+          "$value": "500"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        },
+        "line-height": {
+          "$value": "1.5"
+        }
+      }
+    }
+  }
+}

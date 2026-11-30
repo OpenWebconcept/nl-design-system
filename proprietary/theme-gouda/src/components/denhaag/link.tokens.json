@@ -1,0 +1,9 @@
+{
+  "denhaag": {
+    "link": {
+      "hover-color": {
+        "$value": "{owc.color.primary}"
+      }
+    }
+  }
+}

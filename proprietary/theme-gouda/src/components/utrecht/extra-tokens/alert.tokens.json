@@ -1,0 +1,11 @@
+{
+  "utrecht": {
+    "alert": {
+      "icon": {
+        "gap": {
+          "$value": "{gouda.size.xs}"
+        }
+      }
+    }
+  }
+}
