@@ -59,7 +59,7 @@ Disabled states are exempt from the contrast requirement and stay as they are.
 
 ### Deliberate differences in the tokens of this design system
 
-- Headings 1 to 3 (`nl.heading.*`) use the Conduction sizes from a viewport of 1440px and scale down to the sizes of `@openwebconcept/design-tokens` on small screens, so long words fit on a phone. Heading 5 uses weight 300: the Conduction token asks for 100, but the set does not load Roboto in weight 100, so it shows as 300. The Conduction set has no heading 6, so it keeps the defaults.
+- Headings 1 to 3 (`nl.heading.*`) use the Conduction sizes from a viewport of 1440px and scale down to the sizes of `@openwebconcept/design-tokens` on small screens, so long words fit on a phone. Headings 4 and 5 use weight 500 instead of the Conduction 300 and 100, so they stand out from the body text (weight 300); heading 4 has the same size as body text. The Conduction set has no heading 6, so heading 6 takes the values of heading 5 and the headings keep getting smaller.
 - Body text (`owc.typography.*`) has a line height of 1.5 instead of the 1.5em of the Conduction paragraph, so the line height scales with the font size of nested text.
 - The case card (`denhaag.case-card.*`) shows the date in `#00784a` instead of the Conduction `#007c4c`, because `#007c4c` does not meet 4.5:1 on the tinted background of the Den Haag case card (4.4:1). The case card keeps its folder shape; it takes over the radius, the padding and the colours of the title and the date from the Conduction card.
 
