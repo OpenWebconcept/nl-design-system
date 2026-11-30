@@ -8,18 +8,23 @@
       },
       "font-size": {
         "sm": {
-          "$value": "0.9rem"
+          "$value": "{leiden.font-size.sm}"
         },
         "base": {
-          "$value": "1rem"
+          "$value": "{leiden.font-size.md}"
         },
         "lg": {
-          "$value": "1.1rem"
+          "$value": "{leiden.font-size.lg}"
+        }
+      },
+      "font-weight": {
+        "base": {
+          "$value": "{leiden.typography.font-weight.normal}"
         }
       },
       "line-height": {
         "base": {
-          "$value": "1.7"
+          "$value": "1.5"
         }
       }
     }

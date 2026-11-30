@@ -1,8 +1,18 @@
 {
+  "basis": {
+    "focus": {
+      "outline-color": {
+        "$value": "{leiden.color.black.9}"
+      }
+    }
+  },
   "owc": {
     "focus": {
       "outline-offset": {
-        "$value": "0.3em"
+        "$value": "3px"
+      },
+      "outline-style": {
+        "$value": "dotted"
       }
     }
   }

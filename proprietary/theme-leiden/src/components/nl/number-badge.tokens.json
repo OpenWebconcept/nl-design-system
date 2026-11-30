@@ -1,0 +1,27 @@
+{
+  "nl": {
+    "number-badge": {
+      "background-color": {
+        "$value": "{owc.color.primary}"
+      },
+      "border-radius": {
+        "$value": "50%"
+      },
+      "color": {
+        "$value": "#ffffff"
+      },
+      "font-size": {
+        "$value": "{basis.text.font-size.md}"
+      },
+      "font-weight": {
+        "$value": "{basis.text.font-weight.default}"
+      },
+      "padding-block": {
+        "$value": "4px"
+      },
+      "padding-inline": {
+        "$value": "4px"
+      }
+    }
+  }
+}

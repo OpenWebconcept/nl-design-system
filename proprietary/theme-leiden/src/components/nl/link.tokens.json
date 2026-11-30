@@ -1,0 +1,12 @@
+{
+  "nl": {
+    "link": {
+      "hover-color": {
+        "$value": "#b81f0e"
+      },
+      "text-underline-offset": {
+        "$value": "2px"
+      }
+    }
+  }
+}

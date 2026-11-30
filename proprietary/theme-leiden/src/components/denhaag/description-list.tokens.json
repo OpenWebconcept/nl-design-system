@@ -1,0 +1,12 @@
+{
+  "denhaag": {
+    "description-list": {
+      "margin-block-end": {
+        "$value": "16px"
+      },
+      "margin-block-start": {
+        "$value": "16px"
+      }
+    }
+  }
+}
