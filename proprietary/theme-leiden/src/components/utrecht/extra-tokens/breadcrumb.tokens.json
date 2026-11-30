@@ -1,0 +1,31 @@
+{
+  "utrecht": {
+    "breadcrumb-nav": {
+      "background-color": {
+        "$value": "{leiden.color.lightgrey.89}"
+      },
+      "border-radius": {},
+      "padding-inline-start": {
+        "$value": "30px"
+      },
+      "padding-inline-end": {
+        "$value": "30px"
+      },
+      "padding-block-start": {
+        "$value": "17px"
+      },
+      "padding-block-end": {
+        "$value": "17px"
+      },
+      "link": {
+        "font-weight": {},
+        "disabled": {
+          "background-color": {}
+        },
+        "hover": {
+          "background-color": {}
+        }
+      }
+    }
+  }
+}

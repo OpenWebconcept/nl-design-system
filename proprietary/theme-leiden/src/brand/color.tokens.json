@@ -2,7 +2,10 @@
   "owc": {
     "color": {
       "primary": {
-        "$value": "#035989"
+        "$value": "{leiden.color.primary}"
+      },
+      "danger": {
+        "$value": "{leiden.color.error}"
       }
     }
   }

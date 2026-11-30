@@ -1,0 +1,24 @@
+{
+  "utrecht": {
+    "focus": {
+      "background-color": {},
+      "color": {},
+      "outline-color": {
+        "$value": "{leiden.color.black.9}",
+        "$description": "WCAG contrast correction; the Conduction set has {leiden.color.white.100}"
+      },
+      "outline-offset": {
+        "$value": "3px"
+      },
+      "outline-style": {
+        "$value": "dotted"
+      },
+      "outline-width": {
+        "$value": "{leiden.size.3xs}"
+      },
+      "inverse": {
+        "outline-color": {}
+      }
+    }
+  }
+}

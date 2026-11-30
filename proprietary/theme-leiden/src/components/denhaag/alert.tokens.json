@@ -1,0 +1,9 @@
+{
+  "denhaag": {
+    "alert": {
+      "gap": {
+        "$value": "8px"
+      }
+    }
+  }
+}
