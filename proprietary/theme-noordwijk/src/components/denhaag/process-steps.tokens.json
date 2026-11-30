@@ -1,9 +1,6 @@
 {
   "denhaag": {
     "process-steps": {
-      "font-family": {
-        "$value": "\"Roboto\", Monospace, Arial, sans-serif"
-      },
       "font-size": {
         "$value": "{basis.text.font-size.md}"
       },
@@ -13,9 +10,6 @@
       "step-heading": {
         "color": {
           "$value": "{basis.color.default.color-document}"
-        },
-        "font-family": {
-          "$value": "\"Roboto\", Monospace, Arial, sans-serif"
         },
         "font-size": {
           "$value": "1.125rem"
