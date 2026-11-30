@@ -4,7 +4,7 @@ Design tokens for the Gooise Meren municipality theme.
 
 ## Sources
 
-This theme contains the complete [Gooise Meren set from the Conduction theme repository](https://github.com/ConductionNL/conduction-theme/tree/d1107833d3e97a03f5ccf62a5fd7d31cb945d0af/municipalities/gooise-meren-design-tokens) (`main`, commit `d110783`), so it can replace `@nl-design-system-unstable/gooise-meren-design-tokens`. It outputs the same CSS variables with the same values (`--gooise-meren-*`, `--utrecht-*`, `--conduction-*`, `--denhaag-*` and `--open-catalogi-*`), apart from the contrast corrections listed below. The selector is `.theme-gooise-meren`, not `.gooise-meren-theme`.
+This theme contains the complete [Gooise Meren set from the Conduction theme repository](https://github.com/ConductionNL/conduction-theme/tree/d1107833d3e97a03f5ccf62a5fd7d31cb945d0af/municipalities/gooise-meren-design-tokens) (`ConductionNL/conduction-theme`, `main`, commit `d110783`). It outputs the same CSS variables with the same values (`--gooise-meren-*`, `--utrecht-*`, `--conduction-*`, `--denhaag-*` and `--open-catalogi-*`), apart from the contrast corrections listed below. The selector is `.theme-gooise-meren`, not `.gooise-meren-theme`.
 
 The Conduction tokens are in folders per vendor, as in the Conduction repository:
 
