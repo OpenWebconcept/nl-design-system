@@ -1,0 +1,39 @@
+{
+  "basis": {
+    "color": {
+      "negative": {
+        "bg-default": {
+          "$value": "{gooise-meren.color.alert-error-background}"
+        },
+        "color-default": {
+          "$value": "{gooise-meren.color.alert-error}"
+        },
+        "color-document": {
+          "$value": "{gooise-meren.color.alert-error}"
+        }
+      },
+      "positive": {
+        "bg-default": {
+          "$value": "{gooise-meren.color.alert-succes-background}"
+        },
+        "color-default": {
+          "$value": "{gooise-meren.color.alert-succes}"
+        },
+        "color-document": {
+          "$value": "{gooise-meren.color.alert-succes}"
+        }
+      },
+      "warning": {
+        "bg-default": {
+          "$value": "{gooise-meren.color.alert-warning-background}"
+        },
+        "color-default": {
+          "$value": "{gooise-meren.color.alert-warning}"
+        },
+        "color-document": {
+          "$value": "{gooise-meren.color.alert-warning}"
+        }
+      }
+    }
+  }
+}
