@@ -1,0 +1,112 @@
+{
+  "utrecht": {
+    "heading-1": {
+      "color": {
+        "$value": "{noordwijk.color.primary} !important"
+      },
+      "font-family": {
+        "$value": "{noordwijk.typography.roboto.font-family}"
+      },
+      "font-size": {
+        "$value": "2.25rem",
+        "$description": "36px"
+      },
+      "font-weight": {
+        "$value": "{noordwijk.typography.font-weight.bold}"
+      },
+      "line-height": {},
+      "margin-block-end": {
+        "$value": "{noordwijk.size.2xl}"
+      },
+      "margin-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    },
+    "heading-2": {
+      "color": {
+        "$value": "{noordwijk.color.primary}"
+      },
+      "font-family": {
+        "$value": "{noordwijk.typography.roboto.font-family}"
+      },
+      "font-size": {
+        "$value": "1.625rem",
+        "$description": "26px"
+      },
+      "font-weight": {
+        "$value": "{noordwijk.typography.font-weight.bold}"
+      },
+      "line-height": {},
+      "margin-block-end": {
+        "$value": "{noordwijk.size.2xl}"
+      },
+      "margin-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    },
+    "heading-3": {
+      "color": {
+        "$value": "{noordwijk.color.primary}"
+      },
+      "font-family": {
+        "$value": "{noordwijk.typography.roboto.font-family}"
+      },
+      "font-size": {
+        "$value": "1.313rem",
+        "$description": "21px"
+      },
+      "font-weight": {
+        "$value": "{noordwijk.typography.font-weight.normal}"
+      },
+      "line-height": {},
+      "margin-block-end": {
+        "$value": "{noordwijk.size.xl}"
+      },
+      "margin-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    },
+    "heading-4": {
+      "color": {
+        "$value": "{noordwijk.color.primary}"
+      },
+      "font-family": {
+        "$value": "{noordwijk.typography.roboto.font-family}"
+      },
+      "font-size": {
+        "$value": "{noordwijk.font-size.md}"
+      },
+      "font-weight": {
+        "$value": "{noordwijk.typography.font-weight.normal}"
+      },
+      "line-height": {},
+      "margin-block-end": {
+        "$value": "{noordwijk.size.lg}"
+      },
+      "margin-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    },
+    "heading-5": {
+      "color": {
+        "$value": "{noordwijk.color.primary}"
+      },
+      "font-family": {
+        "$value": "{noordwijk.typography.roboto.font-family}"
+      },
+      "font-size": {
+        "$value": "{noordwijk.font-size.sm}"
+      },
+      "font-weight": {
+        "$value": "{noordwijk.typography.font-weight.light}"
+      },
+      "line-height": {},
+      "margin-block-end": {
+        "$value": "{noordwijk.size.lg}"
+      },
+      "margin-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    }
+  }
+}

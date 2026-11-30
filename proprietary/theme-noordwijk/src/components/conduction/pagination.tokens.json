@@ -1,0 +1,168 @@
+{
+  "conduction": {
+    "pagination": {
+      "container": {
+        "background-color": {
+          "$value": "unset"
+        },
+        "padding-inline-start": {
+          "$value": "0px"
+        },
+        "padding-inline-end": {
+          "$value": "0px"
+        },
+        "padding-block-start": {
+          "$value": "0px"
+        },
+        "padding-block-end": {
+          "$value": "0px"
+        }
+      },
+      "item": {
+        "gap": {
+          "$value": "{noordwijk.size.xs}"
+        },
+        "color": {
+          "$value": "{noordwijk.color.black.0}"
+        },
+        "background-color": {
+          "$value": "{noordwijk.color.white.100}"
+        },
+        "padding-inline-start": {
+          "$value": "1.2rem"
+        },
+        "padding-inline-end": {
+          "$value": "1.2rem"
+        },
+        "padding-block-start": {
+          "$value": "0.8rem"
+        },
+        "padding-block-end": {
+          "$value": "0.8rem"
+        },
+        "font-size": {
+          "$value": "{utrecht.document.font-size}"
+        },
+        "font-weight": {
+          "$value": "{noordwijk.typography.font-weight.normal}"
+        },
+        "font-family": {
+          "$value": "{noordwijk.typography.roboto-slab.font-family}"
+        },
+        "border-width": {},
+        "border-style": {},
+        "border-color": {},
+        "border-bottom-width": {},
+        "border-bottom-style": {},
+        "border-bottom-color": {},
+        "border-radius": {}
+      },
+      "navigation-button": {
+        "color": {
+          "$value": "{noordwijk.color.black.0}"
+        },
+        "background-color": {
+          "$value": "{noordwijk.color.white.100}"
+        },
+        "border-width": {
+          "$value": "0px"
+        },
+        "border-style": {},
+        "border-color": {},
+        "border-bottom-width": {},
+        "border-bottom-style": {},
+        "border-bottom-color": {},
+        "border-radius": {},
+        "padding-inline-start": {
+          "$value": "1.2rem"
+        },
+        "padding-inline-end": {
+          "$value": "1.2rem"
+        },
+        "padding-block-start": {
+          "$value": "0.8rem"
+        },
+        "padding-block-end": {
+          "$value": "0.8rem"
+        },
+        "disabled": {
+          "color": {},
+          "background-color": {
+            "$value": "{noordwijk.color.lightgrey.96}"
+          },
+          "border-width": {
+            "$value": "0px"
+          },
+          "border-style": {},
+          "border-color": {},
+          "border-bottom-width": {},
+          "border-bottom-style": {},
+          "border-bottom-color": {},
+          "border-radius": {}
+        },
+        "hover": {
+          "color": {
+            "$value": "{noordwijk.color.white.100}"
+          },
+          "background-color": {
+            "$value": "{noordwijk.color.light-blue.46}",
+            "$description": "WCAG contrast correction; the Conduction set has {noordwijk.color.light-blue.58}"
+          },
+          "border-width": {
+            "$value": "0px"
+          },
+          "border-style": {},
+          "border-color": {},
+          "border-bottom-width": {},
+          "border-bottom-style": {},
+          "border-bottom-color": {},
+          "border-radius": {}
+        }
+      },
+      "current-page": {
+        "color": {
+          "$value": "{noordwijk.color.white.100}"
+        },
+        "background-color": {
+          "$value": "{noordwijk.color.light-blue.46}",
+          "$description": "WCAG contrast correction; the Conduction set has {noordwijk.color.light-blue.58}"
+        },
+        "font-weight": {
+          "$value": "{noordwijk.typography.font-weight.normal}"
+        },
+        "text-decoration": {
+          "$value": "unset"
+        },
+        "border-width": {},
+        "border-style": {},
+        "border-color": {},
+        "border-bottom-width": {},
+        "border-bottom-style": {},
+        "border-bottom-color": {}
+      },
+      "page": {
+        "hover": {
+          "color": {
+            "$value": "{noordwijk.color.white.100}"
+          },
+          "background-color": {
+            "$value": "{noordwijk.color.light-blue.46}",
+            "$description": "WCAG contrast correction; the Conduction set has {noordwijk.color.light-blue.58}"
+          },
+          "text-decoration": {
+            "$value": "unset"
+          },
+          "text-decoration-thickness": {
+            "$value": "0px"
+          },
+          "border-width": {},
+          "border-style": {},
+          "border-color": {},
+          "border-bottom-width": {},
+          "border-bottom-style": {},
+          "border-bottom-color": {}
+        }
+      }
+    }
+  }
+}

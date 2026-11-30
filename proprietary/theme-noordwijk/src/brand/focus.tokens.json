@@ -1,8 +1,15 @@
 {
+  "basis": {
+    "focus": {
+      "outline-color": {
+        "$value": "{noordwijk.color.black.0}"
+      }
+    }
+  },
   "owc": {
     "focus": {
       "outline-offset": {
-        "$value": "4px"
+        "$value": "{noordwijk.size.2xs}"
       }
     }
   }

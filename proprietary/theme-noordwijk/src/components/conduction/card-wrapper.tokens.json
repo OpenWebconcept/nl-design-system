@@ -1,0 +1,49 @@
+{
+  "conduction": {
+    "card-wrapper": {
+      "background-color": {
+        "$value": "{noordwijk.color.white.100}"
+      },
+      "border-color": {},
+      "border-style": {},
+      "border-width": {
+        "$value": "unset"
+      },
+      "border-bottom-color": {},
+      "border-bottom-style": {},
+      "border-bottom-width": {},
+      "border-radius": {
+        "$value": "5px"
+      },
+      "transition": {},
+      "box-shadow": {},
+      "color": {
+        "$value": "{noordwijk.color.black.0}"
+      },
+      "hover": {
+        "background-color": {},
+        "color": {},
+        "border-color": {},
+        "border-style": {},
+        "border-width": {},
+        "border-bottom-color": {},
+        "border-bottom-style": {},
+        "border-bottom-width": {},
+        "border-radius": {},
+        "box-shadow": {}
+      },
+      "padding-inline-end": {
+        "$value": "{noordwijk.size.md}"
+      },
+      "padding-inline-start": {
+        "$value": "{noordwijk.size.md}"
+      },
+      "padding-block-end": {
+        "$value": "{noordwijk.size.md}"
+      },
+      "padding-block-start": {
+        "$value": "{noordwijk.size.md}"
+      }
+    }
+  }
+}

@@ -5,6 +5,21 @@
         "sans": {
           "$value": "Roboto, sans-serif"
         }
+      },
+      "font-size": {
+        "base": {
+          "$value": "{noordwijk.font-size.md}"
+        }
+      },
+      "font-weight": {
+        "base": {
+          "$value": "{noordwijk.typography.font-weight.normal}"
+        }
+      },
+      "line-height": {
+        "base": {
+          "$value": "1.5"
+        }
       }
     }
   }

@@ -2,7 +2,7 @@
   "owc": {
     "color": {
       "primary": {
-        "$value": "#2c2276"
+        "$value": "{noordwijk.color.primary}"
       }
     }
   }
