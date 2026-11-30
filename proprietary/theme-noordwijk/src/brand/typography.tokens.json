@@ -7,8 +7,14 @@
         }
       },
       "font-size": {
+        "sm": {
+          "$value": "{noordwijk.font-size.sm}"
+        },
         "base": {
           "$value": "{noordwijk.font-size.md}"
+        },
+        "lg": {
+          "$value": "{noordwijk.font-size.lg}"
         }
       },
       "font-weight": {
