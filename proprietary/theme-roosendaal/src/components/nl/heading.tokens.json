@@ -1,0 +1,126 @@
+{
+  "nl": {
+    "heading": {
+      "level-1": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "clamp(1.7364rem, 1.6611rem + 0.3766vw, 2rem)"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.56097"
+        },
+        "margin-block-end": {
+          "$value": "48px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-2": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "clamp(1.6538rem, 1.6263rem + 0.1374vw, 1.75rem)"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.58333"
+        },
+        "margin-block-end": {
+          "$value": "48px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-3": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "clamp(1.575rem, 1.5607rem + 0.0714vw, 1.625rem)"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.59375"
+        },
+        "margin-block-end": {
+          "$value": "32px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-4": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "1.5rem"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.60714"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-5": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "1.313rem"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.64"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      },
+      "level-6": {
+        "color": {
+          "$value": "#014b2c"
+        },
+        "font-size": {
+          "$value": "1.313rem"
+        },
+        "font-weight": {
+          "$value": "700"
+        },
+        "line-height": {
+          "$value": "1.64"
+        },
+        "margin-block-end": {
+          "$value": "24px"
+        },
+        "margin-block-start": {
+          "$value": "18px"
+        }
+      }
+    }
+  }
+}
