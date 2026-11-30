@@ -1,0 +1,9 @@
+{
+  "utrecht": {
+    "icon": {
+      "gap": {
+        "$value": "{gooise-meren.size.xs}"
+      }
+    }
+  }
+}

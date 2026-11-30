@@ -1,0 +1,56 @@
+{
+  "utrecht": {
+    "form-input": {
+      "border-bottom-width": {},
+      "border-color": {
+        "$value": "{gooise-meren.color.beige.38}"
+      },
+      "border-radius": {
+        "$value": "6px"
+      },
+      "border-width": {
+        "$value": "{gooise-meren.size.3xs}"
+      },
+      "color": {
+        "$value": "{gooise-meren.color.black.15}"
+      },
+      "font-family": {
+        "$value": "{gooise-meren.typography.rehn.font-family}"
+      },
+      "font-size": {
+        "$value": "1rem",
+        "$description": "16px"
+      },
+      "min-inline-height": {},
+      "max-inline-size": {},
+      "padding-block-end": {
+        "$value": "{gooise-meren.size.xs}"
+      },
+      "padding-block-start": {
+        "$value": "{gooise-meren.size.xs}"
+      },
+      "padding-inline-end": {
+        "$value": "{gooise-meren.size.sm}"
+      },
+      "padding-inline-start": {
+        "$value": "{gooise-meren.size.sm}"
+      },
+      "disabled": {
+        "border-color": {},
+        "color": {}
+      },
+      "invalid": {
+        "border-color": {
+          "$value": "{gooise-meren.color.error}"
+        },
+        "border-width": {
+          "$value": "{gooise-meren.size.4xs}"
+        }
+      },
+      "read-only": {
+        "border-color": {},
+        "color": {}
+      }
+    }
+  }
+}

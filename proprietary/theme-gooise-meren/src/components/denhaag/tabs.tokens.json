@@ -1,0 +1,52 @@
+{
+  "denhaag": {
+    "tabs": {
+      "border-color": {
+        "$value": "#d1d1d1"
+      },
+      "tab": {
+        "color": {
+          "$value": "#4a4a4a"
+        },
+        "font-size": {
+          "$value": "{basis.text.font-size.md}"
+        },
+        "font-weight": {
+          "$value": "{basis.text.font-weight.default}"
+        },
+        "padding-block-end": {
+          "$value": "8px"
+        },
+        "padding-block-start": {
+          "$value": "8px"
+        },
+        "padding-inline-end": {
+          "$value": "14px"
+        },
+        "padding-inline-start": {
+          "$value": "14px"
+        },
+        "selected-color": {
+          "$value": "#4a4a4a"
+        },
+        "selected-font-weight": {
+          "$value": "700"
+        },
+        "panel": {
+          "padding-block-end": {
+            "$value": "24px"
+          },
+          "padding-block-start": {
+            "$value": "24px"
+          },
+          "padding-inline-end": {
+            "$value": "24px"
+          },
+          "padding-inline-start": {
+            "$value": "24px"
+          }
+        }
+      }
+    }
+  }
+}

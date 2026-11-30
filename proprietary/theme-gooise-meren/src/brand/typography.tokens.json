@@ -8,13 +8,18 @@
       },
       "font-size": {
         "sm": {
-          "$value": "1rem"
+          "$value": "{gooise-meren.font-size.sm}"
         },
         "base": {
-          "$value": "1.125rem"
+          "$value": "{gooise-meren.font-size.md}"
         },
         "lg": {
-          "$value": "1.25rem"
+          "$value": "{gooise-meren.font-size.lg}"
+        }
+      },
+      "font-weight": {
+        "base": {
+          "$value": "{gooise-meren.typography.font-weight.normal}"
         }
       },
       "line-height": {

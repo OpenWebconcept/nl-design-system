@@ -2,7 +2,7 @@
   "basis": {
     "focus": {
       "outline-color": {
-        "$value": "#441d42"
+        "$value": "{gooise-meren.color.purple.19}"
       }
     }
   },

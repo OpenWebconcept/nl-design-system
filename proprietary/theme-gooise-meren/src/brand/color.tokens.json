@@ -2,7 +2,7 @@
   "owc": {
     "color": {
       "primary": {
-        "$value": "#c00862"
+        "$value": "{gooise-meren.color.primary}"
       }
     }
   }
