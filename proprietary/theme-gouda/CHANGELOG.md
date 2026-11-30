@@ -1,5 +1,15 @@
 # @openwebconcept/theme-gouda
 
+## 2.1.0
+
+### Minor Changes
+
+- 04316dd: The Gouda theme now contains the complete Gouda set from the Conduction theme repository (`ConductionNL/conduction-theme`): the same CSS variables with the same values, apart from a few contrast corrections. The tokens of this design system refer to the Conduction tokens, and the buttons follow the website. The tokens are in folders per vendor.
+
+### Patch Changes
+
+- 17308f9: Added `owc.typography.font-weight.base` and `basis.text.font-weight.default` for the weight of body text, so a theme can set it. The description list uses it. The default stays 400, so nothing changes visually.
+
 ## 2.0.0
 
 ### Minor Changes

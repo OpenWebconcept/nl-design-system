@@ -1,6 +1,6 @@
 {
   "name": "@openwebconcept/theme-owc",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Community for NL Design System",
   "description": "Default OpenWebconcept theme — emits OWC brand tokens scoped to the .theme-owc selector",
   "license": "SEE LICENSE IN LICENSE.md",
