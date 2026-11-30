@@ -8,18 +8,23 @@
       },
       "font-size": {
         "sm": {
-          "$value": "0.875rem"
+          "$value": "{gouda.font-size.sm}"
         },
         "base": {
-          "$value": "1rem"
+          "$value": "{gouda.font-size.md}"
         },
         "lg": {
-          "$value": "clamp(1.1rem, 1.0483rem + 0.2207vw, 1.2rem)"
+          "$value": "{gouda.font-size.lg}"
+        }
+      },
+      "font-weight": {
+        "base": {
+          "$value": "{gouda.typography.font-weight.normal}"
         }
       },
       "line-height": {
         "base": {
-          "$value": "1.75"
+          "$value": "1.5"
         }
       }
     }

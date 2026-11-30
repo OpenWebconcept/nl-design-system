@@ -1,0 +1,49 @@
+{
+  "denhaag": {
+    "case-card": {
+      "border-radius": {
+        "$value": "0px"
+      },
+      "context-color": {
+        "$value": "#6b6b6b"
+      },
+      "title-color": {
+        "$value": "#333333"
+      },
+      "list": {
+        "context-color": {
+          "$value": "#6b6b6b"
+        },
+        "title-color": {
+          "$value": "#333333"
+        },
+        "wrapper": {
+          "padding-block-end": {
+            "$value": "18px"
+          },
+          "padding-block-start": {
+            "$value": "18px"
+          },
+          "padding-inline-end": {
+            "$value": "18px"
+          },
+          "padding-inline-start": {
+            "$value": "18px"
+          }
+        }
+      },
+      "wrapper-padding-block-end": {
+        "$value": "18px"
+      },
+      "wrapper-padding-block-start": {
+        "$value": "18px"
+      },
+      "wrapper-padding-inline-end": {
+        "$value": "18px"
+      },
+      "wrapper-padding-inline-start": {
+        "$value": "18px"
+      }
+    }
+  }
+}

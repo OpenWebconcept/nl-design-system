@@ -1,0 +1,50 @@
+{
+  "basis": {
+    "color": {
+      "info": {
+        "bg-default": {
+          "$value": "{gouda.color.alert-info-background}"
+        },
+        "color-default": {
+          "$value": "{gouda.color.alert-info}"
+        },
+        "color-document": {
+          "$value": "{gouda.color.alert-info}"
+        }
+      },
+      "negative": {
+        "bg-default": {
+          "$value": "{gouda.color.alert-error-background}"
+        },
+        "color-default": {
+          "$value": "{gouda.color.alert-error}"
+        },
+        "color-document": {
+          "$value": "{gouda.color.alert-error}"
+        }
+      },
+      "positive": {
+        "bg-default": {
+          "$value": "{gouda.color.alert-succes-background}"
+        },
+        "color-default": {
+          "$value": "{gouda.color.alert-succes}"
+        },
+        "color-document": {
+          "$value": "{gouda.color.alert-succes}"
+        }
+      },
+      "warning": {
+        "bg-default": {
+          "$value": "{gouda.color.alert-warning-background}"
+        },
+        "color-default": {
+          "$value": "{gouda.color.alert-warning}"
+        },
+        "color-document": {
+          "$value": "{gouda.color.alert-warning}"
+        }
+      }
+    }
+  }
+}

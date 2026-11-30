@@ -2,7 +2,7 @@
   "owc": {
     "color": {
       "primary": {
-        "$value": "#ea1017"
+        "$value": "{gouda.color.primary}"
       }
     }
   }

@@ -1,0 +1,12 @@
+{
+  "nl": {
+    "link": {
+      "hover-color": {
+        "$value": "{owc.color.primary}"
+      },
+      "text-underline-offset": {
+        "$value": "2px"
+      }
+    }
+  }
+}
