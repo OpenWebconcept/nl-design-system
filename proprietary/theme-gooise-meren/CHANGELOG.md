@@ -1,5 +1,15 @@
 # @openwebconcept/theme-gooise-meren
 
+## 1.1.0
+
+### Minor Changes
+
+- 0952cc2: The Gooise Meren theme now contains the complete Gooise Meren set from the Conduction theme repository (`ConductionNL/conduction-theme`): the same CSS variables with the same values, apart from a few contrast corrections. The tokens of this design system refer to the Conduction tokens, and the buttons and the focus outline follow the website. The tokens are in folders per vendor.
+
+### Patch Changes
+
+- 17308f9: Added `owc.typography.font-weight.base` and `basis.text.font-weight.default` for the weight of body text, so a theme can set it. The description list uses it. The default stays 400, so nothing changes visually.
+
 ## 1.0.0
 
 ### Major Changes

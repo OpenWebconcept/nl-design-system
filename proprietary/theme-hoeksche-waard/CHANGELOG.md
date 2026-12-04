@@ -1,5 +1,11 @@
 # @openwebconcept/theme-hoeksche-waard
 
+## 2.0.1
+
+### Patch Changes
+
+- 17308f9: Added `owc.typography.font-weight.base` and `basis.text.font-weight.default` for the weight of body text, so a theme can set it. The description list uses it. The default stays 400, so nothing changes visually.
+
 ## 2.0.0
 
 ### Minor Changes
