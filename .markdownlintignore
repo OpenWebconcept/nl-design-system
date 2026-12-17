@@ -4,3 +4,6 @@ node_modules
 # Ignore generated files
 dist
 CHANGELOG.md
+
+# Ignore changesets, whose text goes into a changelog entry and so cannot start with a heading
+.changeset
