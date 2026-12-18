@@ -42,20 +42,19 @@ The website [gouda.nl](https://www.gouda.nl/) (theme stylesheet `theme-fusion/fr
 
 ### Contrast corrections
 
-These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value; the step marker colours are in the process steps of this design system, which use the alert colours of `basis.color.positive` and `basis.color.warning`.
+These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value.
 
 | Token                                                                       | Conduction | Theme     | Reason                                                            |
 | --------------------------------------------------------------------------- | ---------- | --------- | ----------------------------------------------------------------- |
 | `utrecht.link.color`, `hover.color`, `visited.color`                        | `#ea1017`  | `#c60e13` | 4.2:1 on the page background `#f5f5f5`, now 5.6:1                 |
 | `utrecht.calendar.table.days-item-day.is-today.color`                       | `#ea1017`  | `#c60e13` | 3.9:1 on `#fde7e8`, now 5.1:1                                     |
 | `utrecht.form-input.placeholder.color`, `utrecht.textbox.placeholder.color` | `#808080`  | `#767676` | 4.0:1 on white, now 4.5:1; also used by `conduction.input-select` |
-| `denhaag.step-marker.checked.color`                                         | `#28a745`  | `#155724` | 2.5:1 on `#d4edda`, now 7.0:1                                     |
-| `denhaag.step-marker.warning.color`                                         | `#ffc107`  | `#856404` | 1.5:1 on `#fff3cd`, now 5.0:1                                     |
 
 Disabled states are exempt from the contrast requirement and stay as they are. `#ea1017` has a contrast ratio of 4.58:1 with white, both as text on white and as white text on the button. This meets WCAG 2.2 AA, but with little margin, so do not make it lighter.
 
 ### Deliberate differences in the tokens of this design system
 
+- The process steps (`denhaag.step-marker.*`) do not use the green and blue status colours of the Conduction set. Like the other themes and mijn-omgeving, a checked step has a white marker with its border, check and connector in `owc.color.primary`, and the current step is filled with that colour.
 - Headings 1 to 3 (`nl.heading.*`) use the Conduction sizes from a viewport of 1440px and scale down on small screens, so long words fit on a phone, but never below the size of the next heading. Headings 4 and 5 keep the Conduction sizes (1.125rem and 1rem).
 - Heading 5 uses weight 500 instead of the Conduction 100, so it stands out from body text of the same size (weight 400). The Conduction set has no heading 6, so heading 6 takes the values of heading 5.
 - Body text (`owc.typography.*`) has a line height of 1.5 instead of the 1.5em of the Conduction paragraph, so the line height scales with the font size of nested text.

@@ -45,20 +45,19 @@ The website [gemeente.leiden.nl](https://gemeente.leiden.nl/) (theme stylesheet 
 
 ### Contrast corrections
 
-These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value; the step marker colours are in the process steps of this design system, which use the alert colours of `basis.color.positive` and `basis.color.warning`.
+These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value.
 
 | Token                                                 | Conduction | Theme     | Reason                                             |
 | ----------------------------------------------------- | ---------- | --------- | -------------------------------------------------- |
 | `utrecht.focus.outline-color`                         | `#ffffff`  | `#0d1921` | invisible on the white page (1:1), now 17.8:1      |
 | `conduction.primary.top-nav.hover.color`              | `#035688`  | `#dce4ec` | 2.3:1 on the dark navigation `#0d1921`, now 13.9:1 |
 | `utrecht.calendar.table.days-item-day.is-today.color` | `#d62410`  | `#b81f0e` | 4.4:1 on `#fde9e7`, now 5.6:1                      |
-| `denhaag.step-marker.checked.color`                   | `#28a745`  | `#155724` | 2.5:1 on `#d4edda`, now 7.0:1                      |
-| `denhaag.step-marker.warning.color`                   | `#ffc107`  | `#856404` | 1.5:1 on `#fff3cd`, now 5.0:1                      |
 
 The focus outline of this design system (`basis.focus.outline-color`) is also `#0d1921`, dotted with a 3px offset, as in the Conduction set. Disabled states are exempt from the contrast requirement and stay as they are.
 
 ### Deliberate differences in the tokens of this design system
 
+- The process steps (`denhaag.step-marker.*`) do not use the green and blue status colours of the Conduction set. Like the other themes and mijn-omgeving, a checked step has a white marker with its border, check and connector in `owc.color.primary`, and the current step is filled with that colour.
 - Headings 1 to 3 (`nl.heading.*`) use the Conduction sizes from a viewport of 1440px and scale down on small screens, so long words fit on a phone, but never below the size of the next heading. Headings 4 and 5 keep the Conduction sizes (1.125rem and 0.875rem).
 - Headings 4 and 5 use weight 600 instead of the Conduction 400 and 100, so they stand out from body text (weight 400); heading 4 has the same size as body text. The Conduction set has no heading 6, so heading 6 takes the values of heading 5.
 - Body text (`owc.typography.*`) has a line height of 1.5 instead of the 1.5em of the Conduction paragraph, so the line height scales with the font size of nested text.
