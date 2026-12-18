@@ -1,5 +1,11 @@
 # @openwebconcept/design-tokens
 
+## 2.2.0
+
+### Minor Changes
+
+- 3543382: Added design tokens for the `paragraph` component (`--nl-paragraph-*`), taken from the `basis` text and colour tokens. Every theme now includes them; themes that already set their own paragraph tokens keep those. The margins are left to the browser.
+
 ## 2.1.0
 
 ### Minor Changes
