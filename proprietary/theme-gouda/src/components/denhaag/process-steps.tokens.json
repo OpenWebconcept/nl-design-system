@@ -30,14 +30,8 @@
         "$value": "30px"
       },
       "current": {
-        "background-color": {
-          "$value": "{basis.color.info.bg-default}"
-        },
         "border-width": {
           "$value": "5px"
-        },
-        "color": {
-          "$value": "{basis.color.info.color-document}"
         }
       },
       "not-checked": {
@@ -52,36 +46,18 @@
         }
       },
       "checked": {
-        "background-color": {
-          "$value": "{basis.color.positive.bg-default}"
-        },
         "border-width": {
           "$value": "3px"
-        },
-        "color": {
-          "$value": "{basis.color.positive.color-document}"
         }
       },
       "warning": {
-        "background-color": {
-          "$value": "{basis.color.warning.bg-default}"
-        },
         "border-width": {
           "$value": "1px"
-        },
-        "color": {
-          "$value": "{basis.color.warning.color-document}"
         }
       },
       "error": {
-        "background-color": {
-          "$value": "{basis.color.negative.bg-default}"
-        },
         "border-width": {
           "$value": "1px"
-        },
-        "color": {
-          "$value": "{owc.color.danger}"
         }
       }
     }

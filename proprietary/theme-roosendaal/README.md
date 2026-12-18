@@ -52,14 +52,12 @@ The Conduction set has no focus outline tokens, so the outline keeps the solid o
 
 ### Contrast corrections
 
-These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value; the step marker colours are in the process steps of this design system, which use the alert colours of `basis.color.positive` and `basis.color.warning`.
+These Conduction tokens do not meet WCAG 2.2 AA. The theme uses the nearest colour that does. In the Conduction files the corrected token has a description with the Conduction value.
 
 | Token                                                 | Conduction | Theme     | Reason                                                 |
 | ----------------------------------------------------- | ---------- | --------- | ------------------------------------------------------ |
 | `utrecht.breadcrumb-nav.link.hover.color`             | `#328160`  | `#bfe3c0` | 1.6:1 on the green breadcrumb bar `#006139`, now 5.4:1 |
 | `utrecht.calendar.table.days-item-day.is-today.color` | `#238527`  | `#228226` | 4.4:1 on `#ebfaeb`, now 4.5:1                          |
-| `denhaag.step-marker.checked.color`                   | `#28a745`  | `#155724` | 2.5:1 on `#d4edda`, now 7.0:1                          |
-| `denhaag.step-marker.warning.color`                   | `#ffc107`  | `#856404` | 1.5:1 on `#fff3cd`, now 5.0:1                          |
 
 Disabled states are exempt from the contrast requirement and stay as they are.
 
@@ -67,6 +65,7 @@ Disabled states are exempt from the contrast requirement and stay as they are.
 
 From the Conduction set, in the tokens of this design system:
 
+- The process steps (`denhaag.step-marker.*`) do not use the green and blue status colours of the Conduction set. Like the other themes and mijn-omgeving, a checked step has a white marker with its border, check and connector in `owc.color.primary`, and the current step is filled with that colour.
 - The brand layer follows the website (see above): the primary colour, the font, the body text sizes and the line height. Links use the primary colour.
 - Headings (`nl.heading.*`) take over the Conduction sizes, colour (`#014b2c`), weight and line heights, in the font of the website. Headings 1 to 3 scale down slightly on small screens, but never below the size of the next heading. The Conduction set has no heading 6, so heading 6 takes the values of heading 5.
 - The case card (`denhaag.case-card.*`) shows the title in the primary colour of the website instead of the Conduction `#328160`, which does not meet 4.5:1 on the tinted background of the Den Haag case card (4.2:1). The case card keeps its folder shape; it takes over the radius, the padding and the date colour from the Conduction card.
