@@ -39,7 +39,7 @@
     "@openwebconcept/web-components-react": "workspace:*",
     "@openwebconcept/web-components-stencil": "workspace:*",
     "@storybook/addon-a11y": "10.6.6",
-    "@storybook/addon-docs": "10.6.6",
+    "@storybook/addon-docs": "11.1.0",
     "@storybook/addon-links": "10.6.6",
     "@storybook/addon-themes": "10.6.6",
     "@storybook/addon-vitest": "10.6.6",
