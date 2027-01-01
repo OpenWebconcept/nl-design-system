@@ -27,7 +27,7 @@
     "watch:style-dictionary": "chokidar --follow-symlinks --initial --command 'pnpm run build' 'src/**/*.tokens.json'"
   },
   "dependencies": {
-    "@fontsource/roboto": "5.2.9",
+    "@fontsource/roboto": "6.0.0",
     "@fontsource/roboto-slab": "5.2.8"
   },
   "peerDependencies": {
