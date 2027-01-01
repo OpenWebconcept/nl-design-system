@@ -42,7 +42,7 @@
     "@babel/preset-env": "7.29.0",
     "@babel/preset-react": "7.28.5",
     "@babel/preset-typescript": "7.28.5",
-    "@babel/runtime": "7.28.6",
+    "@babel/runtime": "8.1.8",
     "@openwebconcept/components-css": "workspace:*",
     "@rollup/plugin-babel": "7.0.0",
     "@rollup/plugin-commonjs": "29.0.2",
